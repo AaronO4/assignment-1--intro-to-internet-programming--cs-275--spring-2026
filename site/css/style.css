@@ -1,0 +1,72 @@
+body {
+  background-color: beige;
+  margin: 15px;
+}
+
+h1 {
+  font-size: 2rem; /* Root **eM** Size. Multiplies the base size of the font by 2. */
+  text-align: center;
+  padding-top: 10px;
+  padding-left: 10px;
+  padding-bottom: 5px;
+}
+
+h2 {
+  color: #45010F;
+  font-size: 1.5rem;
+  text-align: center;
+  padding-bottom: 50px;
+}
+
+h3 {
+  color: #1F3FFF;
+  font-size: 1.75rem;
+  padding-top: 15px;
+  padding-left: 175px;
+  padding-bottom: 25px;
+}
+
+h4, h5, h6 {
+  color: #00701C;
+  padding-top: 10px;
+  font-size: 1.25rem;
+  padding-left: 175px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Oswald", sans-serif;
+}
+
+.montserrat-established {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.oswald-displayed {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: normal;
+}
+
+p {
+  font-family: "Roboto", serif;
+  padding: 15px 15px 15px 175px;
+  height: 75vh;
+  line-height: 1.5rem;
+}
+
+nav {
+  position: fixed;
+  list-style-type: square;
+  top: 125px;
+  left: 50px;
+  background-color: #D4FFF3;
+  border: 1px solid black;
+}
+
+ul li {
+  margin: 15px 20px 15px 20px;
+}
